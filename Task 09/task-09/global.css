@@ -28,10 +28,19 @@ img {
 }
 
 .brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     color: #c62828;
     font-size: 1.35rem;
     font-weight: bold;
     text-decoration: none;
+}
+
+.brand-icon {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
 }
 
 .nav-panel {
