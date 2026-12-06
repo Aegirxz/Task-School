@@ -1,48 +1,152 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Bi-Chicken</title>
     <link rel="stylesheet" href="global.css">
 </head>
 <body>
     <header class="header">
         <a href="#home" class="brand">Bi-Chicken</a>
-            <nav class="navbar">
+        <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="primary-menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-panel" id="primary-menu">
+            <nav class="navbar" aria-label="Navigasi utama">
                 <ul class="nav-list">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li>
+                        <a href="#home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#about">Tentang</a>
+                    </li>
+                    <li>
+                        <a href="#menu">Menu</a>
+                    </li>
+                    <li>
+                        <a href="#contact">Kontak</a>
+                    </li>
                 </ul>
             </nav>
-
-        <a href="#" class="cta-button">Order Now</a>
+            <a href="#order" class="cta-button">Pesan Sekarang</a>
+        </div>
     </header>
 
     <main>
         <section class="hero" id="home">
             <div class="hero-content">
-            <h1>Ayam Krispi, Bikin Nagih!</h1>
-            <p>Ayam renyah dengan sambal pilihan yang menggugah selera.</p>
-            <a href="#menu" class="cta-button">Lihat Menu</a>
+                <h1>Ayam Krispi, Bikin Nagih, Sambalnya!</h1>
+                <p>Ayam krispi yang renyah di luar, lembut di dalam, dengan sambal pilihan yang bikin nagih.</p>
+                <div class="hero-actions">
+                    <a href="#order" class="cta-button">Pesan Sekarang</a>
+                    <a href="#menu" class="text-link">Lihat Semua Menu →</a>
+                </div>
+                <div class="hero-price"><span>Mulai dari</span><strong>Rp8.000</strong></div>
             </div>
+            <div class="hero-image"><img src="enty.jpg" alt="Ayam krispi dengan sambal"></div>
+        </section>
 
-            <div class="hero-image">
-            <a href="#menu"><img src="images/hero-image.jpg" alt="Ayam Krispi"></a>
-            </div>
+        <section class="connecting-web">
+            <p>DARI DAPUR KECIL, UNTUK SELERA BESAR</p>
+            <h2>Kenalan dengan Bi-Chicken</h2>
         </section>
-            <section class="connecting-web" id="menu">
-            <h2>Cobalah menu Favorit Bi-Chicken!</h2>
-        </section>
+
         <section class="about" id="about">
-            <div class="about-image">Foto menu di sini</div>
-
+            <div class="about-image"><img src=images.jpg alt="Menu Bi-Chicken"></div>
             <div class="about-content">
-                <h2>Renyah di luar, lezat di dalam</h2>
-                <p>Bi-Chicken menyajikan ayam krispi dengan sambal pilihan untuk menemani harimu.</p>
+                <h2>Terlahir dari Ide Sederhana</h2>
+                <p>Bi-Chicken terlahir dari sebuah ide sederhana, yaitu menjual ayam krispi melalui whatsapp yang kemudian berkembang dengan membuka outlet mandiri di sumberingin.</p>
             </div>
+        </section>
+
+        <section class="why-us">
+            <h2>Bukan cuma renyah, ini alasan pilih kami.</h2>
+            <div class="reason-grid">
+                <article class="reason-card"><span>01</span><h3>Ayam Crispy</h3><p>Renyah di luar, lembut di dalam untuk setiap gigitan.</p></article>
+                <article class="reason-card"><span>02</span><h3>Pilihan Sambal</h3><p>Tersedia berbagai sambal yang bisa disesuaikan.</p></article>
+                <article class="reason-card"><span>03</span><h3>Harga Terjangkau</h3><p>Nikmati menu lezat dengan harga ramah kantong.</p></article>
+            </div>
+        </section>
+
+        <section class="menu" id="menu">
+            <p class="section-label">PILIHAN ENAK</p>
+            <h2>Menu enak, harga bersahabat.</h2>
+            <p>Ayam siap disajikan, nikmati Bi-Chicken yang renyah!</p>
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <h3>Sayap</h3><strong>Rp8.000</strong><a href="#order">Pesan</a>
+                </article>
+                <article class="menu-card">
+                    <h3>Paha Bawah</h3><strong>Rp9.000</strong><a href="#order">Pesan</a>
+                </article>
+                <article class="menu-card">
+                    <h3>Paha Atas</h3><strong>Rp10.000</strong><a href="#order">Pesan</a>
+                </article>
+                <article class="menu-card">
+                    <h3>Dada</h3><strong>Rp12.000</strong><a href="#order">Pesan</a>
+                </article>
+                <article class="menu-card">
+                    <h3>Sayap + Nasi</h3><strong>Rp10.000</strong><a href="#order">Pesan</a>
+                </article>
+                <article class="menu-card">
+                    <h3>Paha Bawah + Nasi</h3><strong>Rp11.000</strong><a href="#order">Pesan</a>
+                </article>
+                <article class="menu-card">
+                    <h3>Paha Atas + Nasi</h3><strong>Rp13.000</strong><a href="#order">Pesan</a>
+                </article>
+                <article class="menu-card">
+                    <h3>Dada + Nasi</h3><strong>Rp14.000</strong><a href="#order">Pesan</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="order-strip">
+            <p>Lagi lapar?</p>
+            <h2>Pesan sekarang, siap dilahap dalam hitungan menit.</h2>
+        </section>
+
+        <section class="order-section" id="order">
+            <iframe
+                class="map-embed"
+                id="contact"
+                title="Peta lokasi Bi-Chicken di Sumberingin, Pasuruan"
+                src="https://maps.google.com/maps?q=9MFH%2BVPJ%2C%20Sumberingin%2C%20Sumbersuko%2C%20Kec.%20Gempol%2C%20Pasuruan%2C%20Jawa%20Timur%2067155&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+            <form class="order-form">
+                <h2>Pesan Sekarang</h2>
+                <label>Nama Pemesan<input type="text" name="name" required></label>
+                <label>Menu<select name="menu">
+                    <option>Sayap</option>
+                    <option>Paha Bawah</option>
+                    <option>Paha Atas</option>
+                    <option>Dada Jumbo</option>
+                </select></label>
+                <label>Pesan<textarea name="message" rows="3"></textarea></label>
+                <button type="submit" class="submit-button">Pesan Sekarang →</button>
+            </form>
         </section>
     </main>
+
+    <footer class="footer">
+        <div>
+            <strong class="footer-brand">Bi-Chicken</strong><p>Kriuk Ayamnya Nagih, Sambalnya!</p>
+        </div>
+        <div><strong>NOMOR HUBUNGI</strong><p>WhatsApp: +62 857-5578-5407</p></div>
+        <div><strong>JAM BUKA</strong><p>07.00–21.00 WIB</p></div>
+        <p class="copyright">© 2026 Bi-Chicken. Semua hak cipta dilindungi.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navPanel = document.querySelector(".nav-panel");
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navPanel.classList.toggle("is-open");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+        });
+    </script>
 </body>
+</html>
