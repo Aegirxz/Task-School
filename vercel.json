@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/Task 09/task-09/$1"
+    }
+  ]
+}
